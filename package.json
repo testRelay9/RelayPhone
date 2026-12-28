@@ -1,1 +1,0 @@
-{"name":"phone-mirror","private":true,"scripts":{"start":"node server.js"},"dependencies":{"playwright":"^1.50.0"}}
